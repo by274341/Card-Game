@@ -1,0 +1,122 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 468a46d0ae32c3544b7d98094e6448a9, type: 3}
+  m_Name: AddressableAssetSettings
+  m_EditorClassIdentifier: 
+  m_DefaultGroup: 1c24e83d25e844c4b8719f9c5debac52
+  m_currentHash:
+    serializedVersion: 2
+    Hash: 00000000000000000000000000000000
+  m_OptimizeCatalogSize: 0
+  m_BuildRemoteCatalog: 0
+  m_CatalogRequestsTimeout: 0
+  m_DisableCatalogUpdateOnStart: 0
+  m_InternalIdNamingMode: 0
+  m_InternalBundleIdMode: 1
+  m_AssetLoadMode: 0
+  m_BundledAssetProviderType:
+    m_AssemblyName: Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_ClassName: UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider
+  m_AssetBundleProviderType:
+    m_AssemblyName: Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    m_ClassName: UnityEngine.ResourceManagement.ResourceProviders.AssetBundleProvider
+  m_IgnoreUnsupportedFilesInBuild: 0
+  m_UniqueBundleIds: 0
+  m_EnableJsonCatalog: 0
+  m_NonRecursiveBuilding: 1
+  m_CCDEnabled: 0
+  m_maxConcurrentWebRequests: 3
+  m_UseUWRForLocalBundles: 0
+  m_BundleTimeout: 0
+  m_BundleRetryCount: 0
+  m_BundleRedirectLimit: -1
+  m_SharedBundleSettings: 0
+  m_SharedBundleSettingsCustomGroupIndex: 0
+  m_ContiguousBundles: 1
+  m_StripUnityVersionFromBundleBuild: 0
+  m_DisableVisibleSubAssetRepresentations: 0
+  m_BuiltInBundleNaming: 0
+  mBuiltInBundleCustomNaming: 
+  m_MonoScriptBundleNaming: 0
+  m_CheckForContentUpdateRestrictionsOption: 0
+  m_MonoScriptBundleCustomNaming: 
+  m_RemoteCatalogBuildPath:
+    m_Id: 77eab119c287dc047b6d07c300efb142
+  m_RemoteCatalogLoadPath:
+    m_Id: d92f7c99e2002f4478f380d8b76d50b5
+  m_ContentStateBuildPathProfileVariableName: <default settings path>
+  m_CustomContentStateBuildPath: 
+  m_ContentStateBuildPath: 
+  m_BuildAddressablesWithPlayerBuild: 0
+  m_overridePlayerVersion: '[UnityEditor.PlayerSettings.bundleVersion]'
+  m_GroupAssets:
+  - {fileID: 11400000, guid: da73dd57037776b48bb26d692bb467b2, type: 2}
+  - {fileID: 11400000, guid: 5f46cb23fefbcc44499d7777811ba26d, type: 2}
+  - {fileID: 11400000, guid: 7a6aa5b84e06a2c4a83765f15685dafb, type: 2}
+  - {fileID: 11400000, guid: f17d7f1d25e9c964fba08f6e983d8aea, type: 2}
+  - {fileID: 11400000, guid: 3d269146105c2524eb84e7c1a39c23b6, type: 2}
+  - {fileID: 11400000, guid: ee78f59e46a13784884beca5c243f889, type: 2}
+  m_BuildSettings:
+    m_LogResourceManagerExceptions: 1
+    m_BundleBuildPath: Temp/com.unity.addressables/AssetBundles
+  m_ProfileSettings:
+    m_Profiles:
+    - m_InheritedParent: 
+      m_Id: e147bdbeceba7a7469e42d5b9c1ef713
+      m_ProfileName: Default
+      m_Values:
+      - m_Id: 510dba234ecbcb845a9704ed1866759d
+        m_Value: '[UnityEditor.EditorUserBuildSettings.activeBuildTarget]'
+      - m_Id: 77eab119c287dc047b6d07c300efb142
+        m_Value: 'ServerData/[BuildTarget]'
+      - m_Id: a7b429920a1c4a5438f217197fbb13a7
+        m_Value: '[UnityEngine.AddressableAssets.Addressables.BuildPath]/[BuildTarget]'
+      - m_Id: d92f7c99e2002f4478f380d8b76d50b5
+        m_Value: <undefined>
+      - m_Id: f5ae49ef9e98211459183b0fa29e0500
+        m_Value: '{UnityEngine.AddressableAssets.Addressables.RuntimePath}/[BuildTarget]'
+    m_ProfileEntryNames:
+    - m_Id: 510dba234ecbcb845a9704ed1866759d
+      m_Name: BuildTarget
+      m_InlineUsage: 0
+    - m_Id: 77eab119c287dc047b6d07c300efb142
+      m_Name: Remote.BuildPath
+      m_InlineUsage: 0
+    - m_Id: a7b429920a1c4a5438f217197fbb13a7
+      m_Name: Local.BuildPath
+      m_InlineUsage: 0
+    - m_Id: d92f7c99e2002f4478f380d8b76d50b5
+      m_Name: Remote.LoadPath
+      m_InlineUsage: 0
+    - m_Id: f5ae49ef9e98211459183b0fa29e0500
+      m_Name: Local.LoadPath
+      m_InlineUsage: 0
+    m_ProfileVersion: 1
+  m_LabelTable:
+    m_LabelNames:
+    - default
+    - NormalEnemy_01
+    - EnemyGroup_Start
+    - EnchanterCard
+  m_SchemaTemplates: []
+  m_GroupTemplateObjects:
+  - {fileID: 11400000, guid: a730227e0019bf146a3d766ea677c335, type: 2}
+  m_InitializationObjects: []
+  m_CertificateHandlerType:
+    m_AssemblyName: 
+    m_ClassName: 
+  m_ActivePlayerDataBuilderIndex: 2
+  m_DataBuilders:
+  - {fileID: 11400000, guid: 34c6e35a3cfa4124e9c026b21231572f, type: 2}
+  - {fileID: 11400000, guid: ccecf0eecea70194cbf3b651950c56bf, type: 2}
+  - {fileID: 11400000, guid: f102e7e755de05b4b8dad4dc2d0d0638, type: 2}
+  m_ActiveProfileId: e147bdbeceba7a7469e42d5b9c1ef713

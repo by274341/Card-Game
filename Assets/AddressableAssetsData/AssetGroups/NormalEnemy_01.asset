@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: NormalEnemy_01
+  m_EditorClassIdentifier: 
+  m_GroupName: NormalEnemy_01
+  m_GUID: c0a602d0833c3bf44a13a92b8584eab8
+  m_SerializeEntries:
+  - m_GUID: 0d6701a0854040a448789fca408a4911
+    m_Address: NormalEnemy_001
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - NormalEnemy_01
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1526a6d09cc40dc4d8f61adcf65d270f
+    m_Address: NormalEnemy_003
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - NormalEnemy_01
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cfbf641017f581c4785d926674759be6
+    m_Address: NormalEnemy_002
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - NormalEnemy_01
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 694dbc1d2a2784548a73ed8c4b6794a4, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 5c2aa73a433eab649b6a22224504ced7, type: 2}
+    - {fileID: 11400000, guid: dac53de615dd8a8439cea2f2c490f448, type: 2}

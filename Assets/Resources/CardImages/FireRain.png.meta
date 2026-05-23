@@ -1,0 +1,689 @@
+fileFormatVersion: 2
+guid: 7f58a3a0182ad2548a210d0b48afebe7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4071805244820568039
+    second: FireRain_0
+  - first:
+      213: -1738712404405913512
+    second: FireRain_1
+  - first:
+      213: 3637916427670698708
+    second: FireRain_2
+  - first:
+      213: -1176994955240151560
+    second: FireRain_3
+  - first:
+      213: -7466698358412976661
+    second: FireRain_4
+  - first:
+      213: -4091067806971212973
+    second: FireRain_5
+  - first:
+      213: -3775100372113905872
+    second: FireRain_6
+  - first:
+      213: -7987637882993113564
+    second: FireRain_7
+  - first:
+      213: 5114510281525691171
+    second: FireRain_8
+  - first:
+      213: 2697639580549372749
+    second: FireRain_9
+  - first:
+      213: 4396526364151958466
+    second: FireRain_10
+  - first:
+      213: -6162444663733539078
+    second: FireRain_11
+  - first:
+      213: -940340351948303975
+    second: FireRain_12
+  - first:
+      213: 9058564207448267510
+    second: FireRain_13
+  - first:
+      213: 6883759977761090846
+    second: FireRain_14
+  - first:
+      213: -7730215392461624712
+    second: FireRain_15
+  - first:
+      213: 5168089681684883002
+    second: FireRain_16
+  - first:
+      213: -2226695034214182358
+    second: FireRain_17
+  - first:
+      213: -8559549257537599732
+    second: FireRain_18
+  - first:
+      213: -3343245917310472141
+    second: FireRain_19
+  - first:
+      213: 218993236620924732
+    second: FireRain_20
+  - first:
+      213: 1047209002128185121
+    second: FireRain_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FireRain_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2048
+        height: 2048
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 918c5e304ba0e77c0800000000000000
+      internalID: -4071805244820568039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRain_1
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 703
+        width: 1369
+        height: 1202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 858f1d0c74aded7e0800000000000000
+      internalID: -1738712404405913512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRain_2
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 1086
+        width: 403
+        height: 396
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dabed967b97c7230800000000000000
+      internalID: 3637916427670698708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRain_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 421
+        width: 306
+        height: 316
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f5eb7ef2597aafe0800000000000000
+      internalID: -1176994955240151560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRain_4
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 0
+        width: 643
+        height: 527
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bed5dcd3765f06890800000000000000
+      internalID: -7466698358412976661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRain_5
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 231
+        width: 825
+        height: 896
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35bc175418b9937c0800000000000000
+      internalID: -4091067806971212973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRain_6
+      rect:
+        serializedVersion: 2
+        x: 1684
+        y: 169
+        width: 91
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 037a4b086362c9bc0800000000000000
+      internalID: -3775100372113905872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRain_7
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 150
+        width: 278
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4260ebd6aa5362190800000000000000
+      internalID: -7987637882993113564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRain_8
+      rect:
+        serializedVersion: 2
+        x: 1653
+        y: 117
+        width: 69
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3230c62d0046af640800000000000000
+      internalID: 5114510281525691171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRain_9
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 148
+        width: 20
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4bdda2e7e0ff6520800000000000000
+      internalID: 2697639580549372749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRain_10
+      rect:
+        serializedVersion: 2
+        x: 1997
+        y: 134
+        width: 43
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cbcae43f69930d30800000000000000
+      internalID: 4396526364151958466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRain_11
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 35
+        width: 68
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afe29267a399a7aa0800000000000000
+      internalID: -6162444663733539078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRain_12
+      rect:
+        serializedVersion: 2
+        x: 1948
+        y: 112
+        width: 49
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 991d72a9e6d33f2f0800000000000000
+      internalID: -940340351948303975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRain_13
+      rect:
+        serializedVersion: 2
+        x: 1985
+        y: 117
+        width: 63
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fa9500072c76bd70800000000000000
+      internalID: 9058564207448267510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRain_14
+      rect:
+        serializedVersion: 2
+        x: 2002
+        y: 103
+        width: 46
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1d20816a37088f50800000000000000
+      internalID: 6883759977761090846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRain_15
+      rect:
+        serializedVersion: 2
+        x: 2032
+        y: 92
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87a61179e02c8b490800000000000000
+      internalID: -7730215392461624712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRain_16
+      rect:
+        serializedVersion: 2
+        x: 1720
+        y: 41
+        width: 53
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a36603c0f2eb8b740800000000000000
+      internalID: 5168089681684883002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRain_17
+      rect:
+        serializedVersion: 2
+        x: 1931
+        y: 49
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a229986f9a03911e0800000000000000
+      internalID: -2226695034214182358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRain_18
+      rect:
+        serializedVersion: 2
+        x: 1967
+        y: 0
+        width: 81
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c07430bfc4f563980800000000000000
+      internalID: -8559549257537599732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRain_19
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 0
+        width: 310
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3303fed2d876a91d0800000000000000
+      internalID: -3343245917310472141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRain_20
+      rect:
+        serializedVersion: 2
+        x: 1910
+        y: 42
+        width: 14
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c37d00d30350a0300800000000000000
+      internalID: 218993236620924732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireRain_21
+      rect:
+        serializedVersion: 2
+        x: 1963
+        y: 40
+        width: 18
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12711710a0f688e00800000000000000
+      internalID: 1047209002128185121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 82bdd25bacb47154c82e4b7e4ca0ef73
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FireRain_0: -4071805244820568039
+      FireRain_1: -1738712404405913512
+      FireRain_10: 4396526364151958466
+      FireRain_11: -6162444663733539078
+      FireRain_12: -940340351948303975
+      FireRain_13: 9058564207448267510
+      FireRain_14: 6883759977761090846
+      FireRain_15: -7730215392461624712
+      FireRain_16: 5168089681684883002
+      FireRain_17: -2226695034214182358
+      FireRain_18: -8559549257537599732
+      FireRain_19: -3343245917310472141
+      FireRain_2: 3637916427670698708
+      FireRain_20: 218993236620924732
+      FireRain_21: 1047209002128185121
+      FireRain_3: -1176994955240151560
+      FireRain_4: -7466698358412976661
+      FireRain_5: -4091067806971212973
+      FireRain_6: -3775100372113905872
+      FireRain_7: -7987637882993113564
+      FireRain_8: 5114510281525691171
+      FireRain_9: 2697639580549372749
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

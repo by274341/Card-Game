@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Card
+  m_EditorClassIdentifier: 
+  m_GroupName: Card
+  m_GUID: 573d658b7fa5b4b4bbfeffaedc0daf41
+  m_SerializeEntries:
+  - m_GUID: 0499944f98fac0c4aacc0b24450eb63b
+    m_Address: FireCard
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - EnchanterCard
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3f01cf4adcf3bab4a964cbef77b59a99
+    m_Address: FireRainCard
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - EnchanterCard
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 62f97fe89f8c7a342871dd838672c350
+    m_Address: TestDrawCard
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - EnchanterCard
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 693f9c71bbfd3ff4eb9a78c88a600d48
+    m_Address: ArmorUpCard
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - EnchanterCard
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a462a3290d1c87546b245d7e7e59d7c8
+    m_Address: BurnCard
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - EnchanterCard
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 694dbc1d2a2784548a73ed8c4b6794a4, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 35a1eb03f3ed1f14f93066556c1a23a9, type: 2}
+    - {fileID: 11400000, guid: 7990db03756065248a7138e7aff321ee, type: 2}

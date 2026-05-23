@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66865350e7ff8fa48a164ae9a5a776b0, type: 3}
+  m_Name: Enchanter
+  m_EditorClassIdentifier: 
+  <heroConfig>k__BackingField: Enchanter
+  <heroImageConfig>k__BackingField: EnchanterImg
+  <MaxHp>k__BackingField: 50
+  <PATK>k__BackingField: 0.5
+  <MATK>k__BackingField: 1.5
+  <PDEF>k__BackingField: 1
+  <MDEF>k__BackingField: 1
+  <Deck>k__BackingField:
+  - {fileID: 11400000, guid: 0499944f98fac0c4aacc0b24450eb63b, type: 2}
+  - {fileID: 11400000, guid: 0499944f98fac0c4aacc0b24450eb63b, type: 2}
+  - {fileID: 11400000, guid: 0499944f98fac0c4aacc0b24450eb63b, type: 2}
+  - {fileID: 11400000, guid: 0499944f98fac0c4aacc0b24450eb63b, type: 2}
+  - {fileID: 11400000, guid: 693f9c71bbfd3ff4eb9a78c88a600d48, type: 2}
+  - {fileID: 11400000, guid: 693f9c71bbfd3ff4eb9a78c88a600d48, type: 2}
+  - {fileID: 11400000, guid: 693f9c71bbfd3ff4eb9a78c88a600d48, type: 2}
+  - {fileID: 11400000, guid: 693f9c71bbfd3ff4eb9a78c88a600d48, type: 2}
+  <StartDrawNum>k__BackingField: 5

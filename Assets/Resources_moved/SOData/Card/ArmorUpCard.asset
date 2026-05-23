@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: abc69324544f3f04d9bdaa95b96f2ed9, type: 3}
+  m_Name: ArmorUpCard
+  m_EditorClassIdentifier: 
+  <CardConfig>k__BackingField: ArmorUpCard
+  <CardLevel>k__BackingField: 0
+  <Image>k__BackingField: {fileID: -3094302376565900353, guid: c52c66e8c335c1640a21e3d2c274bfd7,
+    type: 3}
+  <CostType>k__BackingField: 0
+  <CardDescription>k__BackingField: "\u589E\u52A03\u70B9\u9632\u5FA1"
+  <CardVFXIndex>k__BackingField: 0
+  <ManualTargetEffect>k__BackingField:
+    rid: -2
+  <AutoTargetEffects>k__BackingField:
+  - <TargetMode>k__BackingField:
+      rid: 6010265291049140469
+    <TargetEffect>k__BackingField:
+      rid: 6010265291049140465
+  <PhysicalAttackPower>k__BackingField: 0
+  <MagicAttackPower>k__BackingField: 0
+  <PhysicalDefensePower>k__BackingField: 0
+  <MagicDefensePower>k__BackingField: 0
+  <PhysicalCost>k__BackingField: 1
+  <MagicCost>k__BackingField: 0
+  <HealPower>k__BackingField: 0
+  <DrawNum>k__BackingField: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 6010265291049140465
+      type: {class: AddStatusEffectEffect, ns: , asm: Assembly-CSharp}
+      data:
+        statusEffectType: 1
+        stackCount: 3
+    - rid: 6010265291049140469
+      type: {class: HeroTM, ns: , asm: Assembly-CSharp}
+      data: 

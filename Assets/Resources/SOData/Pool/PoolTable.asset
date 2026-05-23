@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7c10e6fbf153f024794f013726d1e45f, type: 3}
+  m_Name: PoolTable
+  m_EditorClassIdentifier: 
+  UIObjectMasks:
+  - index: 1
+    spawnObj: {fileID: 2026731164625240762, guid: 940379bbc41c0b944b4e7ed3d518894f,
+      type: 3}
+    spawnTag: 0
+  - index: 2
+    spawnObj: {fileID: 1112956992789244559, guid: 7c2ebdcd4fedade4e859ff6c711cb54a,
+      type: 3}
+    spawnTag: 0
+  - index: 3
+    spawnObj: {fileID: 7939817890049672343, guid: 17e794b3e12aeaf4da587ae03904cec3,
+      type: 3}
+    spawnTag: 0
+  - index: 4
+    spawnObj: {fileID: 8877261079547533334, guid: 4ff38997869528546a867cc38886151b,
+      type: 3}
+    spawnTag: 0
+  VFXObjectMasks:
+  - index: 1
+    spawnObj: {fileID: 2504214343621411470, guid: 8cba78d93d642c14f8f2d93d0a3cc397,
+      type: 3}
+    spawnTag: 1
+  - index: 2
+    spawnObj: {fileID: 5880797563127281583, guid: 02d2545606ffb5c4daea55883dd3a9c8,
+      type: 3}
+    spawnTag: 1
+  - index: 3
+    spawnObj: {fileID: 8172849020266659018, guid: 96a32bb8838e9a848a293453a175911f,
+      type: 3}
+    spawnTag: 1
+  - index: 4
+    spawnObj: {fileID: 4772634663576830964, guid: e58a86cbae0456847b2a6d667aa50ce5,
+      type: 3}
+    spawnTag: 1
+  EnemyObjectMasks:
+  - index: 1
+    spawnObj: {fileID: 7845223716443048194, guid: 0f7ca6833b726c642a3fc945a0c84a50,
+      type: 3}
+    spawnTag: 2
+  HeroObjectMasks:
+  - index: 1
+    spawnObj: {fileID: 2089540528421739357, guid: c5951722b3485ad4ab7f0b4899c9ac9f,
+      type: 3}
+    spawnTag: 3
+  CardObjectMasks:
+  - index: 1
+    spawnObj: {fileID: 7646421624771864174, guid: 18c9502c65ec883409b366fb4dce725f,
+      type: 3}
+    spawnTag: 4
+  - index: 2
+    spawnObj: {fileID: 7722687005202251175, guid: 9994d721369614640860060fede5eea1,
+      type: 3}
+    spawnTag: 4
+  MapNodeObjectMasks:
+  - index: 1
+    spawnObj: {fileID: 3433823390696378035, guid: 401756e974ee73b498bb81635b0ece30,
+      type: 3}
+    spawnTag: 5
